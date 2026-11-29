@@ -799,6 +799,14 @@
       "media_id": "18102575141091155",
       "status": "published",
       "created_at": 1795900771.1901073
+    },
+    {
+      "source_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "caption": "Hidden malware in AI models is a real threat.\nOver 2400 victims have been affected by malicious GGUF LLM models found on platforms like Hugging Face. This isn't theoretical; it's a direct operational risk for founders and operators.\nIf you use open-source AI models, you need a robust strategy to protect your systems. Blindly downloading can lead to compromised data, system breaches, and significant downtime.\nThese steps are critical. Don't let the promise of open-source innovation blind you to its inherent risks. Proactive security saves your business.\nHow are you securing your AI deployments? Follow @abhijeetkumar.founder for more.\n\nSource: Hacker News\n\n#AIsecurity #LLMsecurity #OpenSourceAI #AIrisks #FounderTips #TechSecurity #Cybersecurity #AIforBusiness #StartupSecurity #OperationalExcellence",
+      "media_id": "18117442682521796",
+      "status": "published",
+      "created_at": 1795955378.6106186
     }
   ]
 }
