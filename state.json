@@ -807,6 +807,14 @@
       "media_id": "18117442682521796",
       "status": "published",
       "created_at": 1795955378.6106186
+    },
+    {
+      "source_url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "caption": "Are your AI agents silently draining your budget?\n\nA recent report highlights that specific 'custom-agent' setups in AI systems can consume up to 4x the quota per token compared to standard configurations. This isn't just a technical detail; it's a direct hit to your operating costs.\n\nFor founders and operators, understanding these hidden consumption patterns is crucial. Every API call, every token processed, contributes to your overall expenditure. Unoptimized agent choices can quickly erode your margins without clear visibility.\n\nDon't let inefficient AI agent usage become a silent budget killer. Implementing a proactive strategy for tracking, evaluating, and optimizing your agent configurations can lead to substantial savings and better resource allocation.\n\nHow are you monitoring your AI agent expenses? Follow @abhijeetkumar.founder for more.\n\nSource: Hacker News\n\n#AIforBusiness #AICosts #AIStrategy #FounderTips #TechOptimization #StartupLife #AIagents #BusinessEfficiency #QuotaManagement #TechInsights",
+      "media_id": "18113945567313600",
+      "status": "published",
+      "created_at": 1795987671.9242308
     }
   ]
 }
