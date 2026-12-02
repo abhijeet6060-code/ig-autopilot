@@ -839,6 +839,14 @@
       "media_id": "18132708976883501",
       "status": "published",
       "created_at": 1796162107.4856231
+    },
+    {
+      "source_url": "https://www.aboutamazon.com/amazon-ergo",
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "caption": "Amazon just dropped Ergo, a new open-weights model built for speed and low cost. For founders, open-weights options mean better margins and more control over your AI stack.\n\nEvaluating new models doesn't have to be complex. Focus on your specific latency and cost benchmarks before changing your production pipeline.\n\nAre you building on open weights yet? Follow @abhijeetkumar.founder for more.\n\nSource: Hacker News\n\n#artificialintelligence #machinelearning #techfounders #startups #softwareengineering #cloudcomputing #businessstrategy #innovation",
+      "media_id": "18204241516391367",
+      "status": "published",
+      "created_at": 1796212744.920687
     }
   ]
 }
