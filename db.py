@@ -37,3 +37,17 @@ def published_last_24h():
     cutoff = time.time() - 86400
     return sum(1 for p in _load()["posts"]
                if p["status"] == "published" and p["created_at"] > cutoff)
+
+
+def bump(name):
+    """Persistent counter in state.json; returns the value before incrementing."""
+    state = _load()
+    counters = state.setdefault("counters", {})
+    n = counters.get(name, 0)
+    counters[name] = n + 1
+    _save(state)
+    return n
+
+
+def recent_titles(prefix, limit=20):
+    return [p["title"] for p in _load()["posts"] if p["source_url"].startswith(prefix)][-limit:]

@@ -92,7 +92,7 @@ def _gemini(system, prompt):
 def _anthropic(system, prompt):
     import anthropic  # optional, paid
     msg = anthropic.Anthropic().messages.create(
-        model=config.CLAUDE_MODEL, max_tokens=2000, system=system,
+        model=config.CLAUDE_MODEL, max_tokens=6000, system=system,
         messages=[{"role": "user", "content": prompt}],
     )
     return "".join(b.text for b in msg.content if b.type == "text")
@@ -234,3 +234,98 @@ def generate_reel_script(trends):
             time.sleep(2)
     raise RuntimeError(f"Could not generate reel script after 3 tries: {last_err}")
 
+
+
+# ---------------------------------------------------------------- infographic series
+
+INFO_ICONS = ("search users layers laptop target chart folder doc gear pencil link bulb megaphone robot chat "
+              "calendar mail star globe phone clock dollar check code video trend refresh shop at rocket eye sparkle")
+
+INFO_PROMPT = """Create an educational Instagram infographic carousel about marketing and AI for founders and small-business owners.
+Format: "<TOPIC> is 6 different jobs" — a cover that names 6 parts, then one slide per part with 6 practical items.
+
+Pick ONE fresh, evergreen, useful topic. Good areas: AI marketing, SEO in the AI era, content marketing, social media growth,
+email marketing, paid ads, AI tools for founders, brand building, sales funnels, AI automation for small business,
+LinkedIn growth, copywriting with AI, personal branding, marketing analytics, prompt writing for marketers, customer retention.
+Do NOT repeat any of these recent topics: {recent}
+
+Return JSON with exactly this shape:
+{{
+  "topic": "<short topic name, e.g. 'Email Marketing'>",
+  "series": "<1-2 word label in caps, e.g. 'EMAIL MARKETING'>",
+  "cover": {{
+    "big": "<the topic in 1-2 words, caps, e.g. 'EMAIL'>",
+    "lead": "IS",
+    "box": "6 DIFFERENT JOBS.",
+    "subtitle": "<max 10 words, wrap 1-3 key words in *asterisks* for a highlight>",
+    "hub_label": "<1 word, caps>",
+    "hub_icon": "<icon>"
+  }},
+  "parts": [
+    {{
+      "title": "<part name, 1-3 words, Title Case>",
+      "icon": "<icon>",
+      "hub_label": "<1 word, caps>",
+      "subtitle": "<max 9 words, one *highlighted phrase*>",
+      "items": [
+        {{"title": "<1-3 words, Title Case>", "desc": "<5-9 words, one *highlighted* phrase of 1-3 words>", "icon": "<icon>"}}
+      ]
+    }}
+  ],
+  "caption": "<hook line, 2-4 short paragraphs teaching the idea, end with a question and 'Follow {handle} for more.', max 1500 chars>",
+  "hashtags": ["<8 to 12 relevant hashtags without #>"]
+}}
+
+Rules:
+- Exactly 6 parts, each with exactly 6 items. Items must be concrete actions, not vague advice.
+- <icon> must be one of: {icons}
+- Never invent statistics, tool prices or quotes. Plain words, no hype."""
+
+
+def _validate_infographic(data):
+    known = set(INFO_ICONS.split())
+    parts = data.get("parts") or []
+    if len(parts) < 6:
+        raise ValueError("Expected 6 parts")
+    data["parts"] = parts = parts[:6]
+    for p in parts:
+        items = p.get("items") or []
+        if len(items) < 6:
+            raise ValueError("Each part needs 6 items")
+        p["items"] = items[:6]
+        for obj in [p] + p["items"]:
+            if obj.get("icon") not in known:
+                obj["icon"] = "sparkle"
+        p.setdefault("hub_label", p.get("title", "").split()[0].upper())
+    cv = data.setdefault("cover", {})
+    cv.setdefault("lead", "IS")
+    cv.setdefault("box", "6 DIFFERENT JOBS.")
+    cv.setdefault("big", data.get("topic", "MARKETING").upper())
+    cv.setdefault("hub_label", cv["big"].split()[0])
+    if cv.get("hub_icon") not in known:
+        cv["hub_icon"] = "sparkle"
+    data.setdefault("series", data.get("topic", "").upper())
+    for key in ("topic", "caption", "hashtags"):
+        if not data.get(key):
+            raise ValueError(f"Missing {key}")
+
+
+def generate_infographic(recent_topics):
+    system = SYSTEM.split("Rules:")[0].format(voice=config.BRAND_VOICE, handle=config.HANDLE) + \
+        "Rules:\n- Plain language, practical, no hype.\n- Output ONLY valid JSON, no markdown fences."
+    prompt = INFO_PROMPT.format(recent=", ".join(recent_topics) or "none", handle=config.HANDLE, icons=INFO_ICONS)
+    last_err = None
+    for _ in range(3):
+        try:
+            data = _parse(_complete(system, prompt))
+            _validate_infographic(data)
+            return data
+        except Exception as e:
+            last_err = e
+            time.sleep(2)
+    raise RuntimeError(f"Could not generate infographic after 3 tries: {last_err}")
+
+
+def infographic_caption(data):
+    tags = " ".join("#" + h.lstrip("#").replace(" ", "") for h in data["hashtags"][:12])
+    return f"{data['caption'].strip()}\n\n{tags}"[:2200]
