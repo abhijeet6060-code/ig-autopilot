@@ -871,6 +871,18 @@
       "media_id": "17942413773124890",
       "status": "published",
       "created_at": 1796420392.0079842
+    },
+    {
+      "source_url": "https://an.dywa.ng/ecc.html",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "caption": "Recent discussions on Hacker News highlight a sharp question: did an AI system independently rediscover a cryptographic attack the NSA has known about since 2015?\n\nDetails are thin on the exact implementation, but the implication for technical founders is clear. Capabilities that once required elite state-level resources are becoming accessible through automated analysis. \n\nIf AI can independently map complex cryptographic flaws, your baseline security posture needs an immediate review. Do not rely on obscurity to keep your systems safe.\n\nHow is your team adapting its security audits for the age of automated vulnerability discovery? Follow @abhijeetkumar.founder for more.\n\nSource: Hacker News\n\n#artificialintelligence #cybersecurity #founders #techbusiness #informationsecurity #softwareengineering #startups #techtrends",
+      "media_id": "18057692972813833",
+      "status": "published",
+      "created_at": 1796473978.6719737
     }
-  ]
+  ],
+  "counters": {
+    "post_style": 1,
+    "palette_editorial": 1
+  }
 }
