@@ -879,10 +879,19 @@
       "media_id": "18057692972813833",
       "status": "published",
       "created_at": 1796473978.6719737
+    },
+    {
+      "source_url": "infographic:ai-marketing:20261205_212920",
+      "title": "AI Marketing",
+      "caption": "Most founders treat AI marketing like a single magic button. It fails because marketing is actually six distinct jobs.\n\nYou need different workflows for research, writing, SEO, email, ads, and data analysis. If you use one generic prompt for all six, your output will sound generic too.\n\nTreat AI as a junior assistant for each specific function. Give it clear constraints, real data, and strict guidelines.\n\nWhich of these six areas are you automating first?\n\nFollow @abhijeetkumar.founder for more.\n\n#AIMarketing #DigitalMarketing #MarketingStrategy #StartupGrowth #BusinessAutomation #FounderLife #MarketingTips #GrowthHacking #SmallBusiness #AIForBusiness",
+      "media_id": "18031755023878745",
+      "status": "published",
+      "created_at": 1796506261.6411562
     }
   ],
   "counters": {
-    "post_style": 1,
-    "palette_editorial": 1
+    "post_style": 2,
+    "palette_editorial": 1,
+    "palette_infographic": 1
   }
 }
