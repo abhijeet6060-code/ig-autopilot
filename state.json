@@ -887,11 +887,19 @@
       "media_id": "18031755023878745",
       "status": "published",
       "created_at": 1796506261.6411562
+    },
+    {
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdU1KdlZrVmhHdTJlNkV3YnhkaFJGM29yVkFMcklYSkJaMTNHLUwzRjc4VV9xOElrVjhfYVBLN3VLa1dQS2ZEOXZHU2pFdGV2bEtKTkQ0N2FMNkczZHU4a05ITHNpQnpFRkVhMEpuQlkxbDhUOXRocmZWTVBpaDhuZVRvLTVhT0hoVmFtV0Q0cEtuNmE1aXN4SXNuVk9NaTFvcERKbnF5R19ZWDY5LWZfOTVTTzFRVmQ0ZU1ESnczTWNHUGZ6Z09DM1BLc1dYZw?oc=5",
+      "title": "AI-generated song hits #1 on pop charts as South Korea’s music industry confronts a new reality - Milwaukee Independent",
+      "caption": "An AI-generated song just hit number one on the pop charts in South Korea. The music industry is confronting a new reality, and every business sector is next.\n\nWhen tools level the playing field for output quality, execution speed and unique distribution are all that remain. If you wait for standards to settle, you are already behind.\n\nHow is your business adapting to generative disruption? Follow @abhijeetkumar.founder for more.\n\nSource: Google News: AI\n\n#artificialintelligence #founders #businessstrategy #techtrends #startups #innovation #futureofwork #operator",
+      "media_id": "18196159579422340",
+      "status": "published",
+      "created_at": 1796560189.2020752
     }
   ],
   "counters": {
-    "post_style": 2,
-    "palette_editorial": 1,
+    "post_style": 3,
+    "palette_editorial": 2,
     "palette_infographic": 1
   }
 }
