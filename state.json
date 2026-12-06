@@ -895,11 +895,19 @@
       "media_id": "18196159579422340",
       "status": "published",
       "created_at": 1796560189.2020752
+    },
+    {
+      "source_url": "infographic:copywriting-with-ai:20261206_212953",
+      "title": "Copywriting with AI",
+      "caption": "Most founders think AI copywriting is just typing 'write a sales page' and hoping for a masterpiece. It never works because AI isn't a writer. It's an assistant.\n\nTo get good results, you have to break copywriting down into distinct operational steps: research, hooks, structure, drafting, editing, and conversion tuning. Treat each one as a separate job.\n\nWhich of these six steps do you skip the most? Follow @abhijeetkumar.founder for more.\n\n#aicopywriting #contentstrategy #businessgrowth #digitalmarketing #marketingtips #artificialintelligence #smallbiz #founders #copywritingtips",
+      "media_id": "18135147406748355",
+      "status": "published",
+      "created_at": 1796592683.448816
     }
   ],
   "counters": {
-    "post_style": 3,
+    "post_style": 4,
     "palette_editorial": 2,
-    "palette_infographic": 1
+    "palette_infographic": 2
   }
 }
