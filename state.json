@@ -903,11 +903,19 @@
       "media_id": "18135147406748355",
       "status": "published",
       "created_at": 1796592683.448816
+    },
+    {
+      "source_url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "title": "LLM UI smells and how to avoid them",
+      "caption": "Most AI products ship with the exact same interface flaws. Users get stuck staring at empty chat boxes with no idea what to type next.\n\nGood AI UX requires moving beyond basic chat wrappers. You need structured inputs and clear state management.\n\nWhat is the worst AI interface you have used recently? Follow @abhijeetkumar.founder for more.\n\nSource: Hacker News\n\n#artificialintelligence #machinelearning #techstartups #founders #businessstrategy #softwareengineering #productdesign",
+      "media_id": "18007109187034459",
+      "status": "published",
+      "created_at": 1796652347.06101
     }
   ],
   "counters": {
-    "post_style": 4,
-    "palette_editorial": 2,
+    "post_style": 5,
+    "palette_editorial": 3,
     "palette_infographic": 2
   }
 }
