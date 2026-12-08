@@ -911,11 +911,19 @@
       "media_id": "18007109187034459",
       "status": "published",
       "created_at": 1796652347.06101
+    },
+    {
+      "source_url": "infographic:seo-in-the-ai-era:20261208_030935",
+      "title": "SEO in the AI era",
+      "caption": "Most founders think SEO is just writing blog posts and hoping for the best. It is not.\n\nSearch engine optimization is actually six distinct operational disciplines: technical audits, keyword research, content creation, AI answer engine optimization, link building, and analytics.\n\nTreating SEO as one monolithic task leads to wasted time and zero traffic growth. Assign these jobs clearly or focus on one at a time.\n\nWhich of these six areas does your business struggle with the most? Drop a comment below.\n\nFollow @abhijeetkumar.founder for more.\n\n#seo #aimarketing #businessgrowth #digitalmarketing #contentstrategy #smallbusiness #founderstories #searchmarketing #marketingstrategy",
+      "media_id": "18361008967168882",
+      "status": "published",
+      "created_at": 1796699475.595316
     }
   ],
   "counters": {
-    "post_style": 5,
+    "post_style": 6,
     "palette_editorial": 3,
-    "palette_infographic": 2
+    "palette_infographic": 3
   }
 }
