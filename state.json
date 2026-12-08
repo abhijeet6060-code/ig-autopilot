@@ -919,11 +919,19 @@
       "media_id": "18361008967168882",
       "status": "published",
       "created_at": 1796699475.595316
+    },
+    {
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdUhVODZuQ29DTklGWDBQRzdtSWVaNnZDLU9vRmxkTzhUZDZfRzkxSF9XRWxNWTc1clBNNjczNFRWbHBhY2Z1T29DWVRrdjBLdS05U19xcHVEUWtTUkpDWnFNTjRZaTZ6UXQtMkIyYWJNVVZncklzNDlWNUwzdUtLUVowMC11OFl0dHQ0a3pIRTRTWGZxWW5iOUVPbFd0eEwwVjhhX1NyNGxBc051R2FF?oc=5",
+      "title": "Avoiding AI's intellectual debt trap by investing in skills - World Economic Forum",
+      "caption": "Relying on artificial intelligence without maintaining team skills creates hidden debt.\n\nWhen tools handle everything, the team loses the ability to spot errors. This report from the World Economic Forum highlights the danger of intellectual debt.\n\nHow is your business balancing automation with skill building? Follow @abhijeetkumar.founder for more.\n\nSource: Google News: AI\n\n#artificialintelligence #businessstrategy #futureofwork #founders #techleadership #innovation #operations",
+      "media_id": "18120088976156017",
+      "status": "published",
+      "created_at": 1796741449.1821501
     }
   ],
   "counters": {
-    "post_style": 6,
-    "palette_editorial": 3,
+    "post_style": 7,
+    "palette_editorial": 4,
     "palette_infographic": 3
   }
 }
