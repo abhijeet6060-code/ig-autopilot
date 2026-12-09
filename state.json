@@ -927,11 +927,19 @@
       "media_id": "18120088976156017",
       "status": "published",
       "created_at": 1796741449.1821501
+    },
+    {
+      "source_url": "infographic:sales-funnels:20261209_001809",
+      "title": "Sales Funnels",
+      "caption": "A sales funnel is not just a landing page with a checkout button.\n\nWhen a funnel underperforms, most founders jump straight to rewriting copy or tweaking ad spend. But funnels are an interconnected machine made up of 6 distinct jobs: capturing demand, packaging the offer, persuasive writing, infrastructure tech, long-term nurturing, and conversion analytics.\n\nIf your tracking breaks, your ad budget bleeds. If your offer lacks clear risk reversal, great copy won't save it. If you have no nurture sequence, 95% of your leads will buy from a competitor six months later.\n\nTreat each of these 6 layers as a standalone system. When you diagnose funnel issues, isolate the exact phase where users drop off before rebuilding from scratch.\n\nWhich of these 6 funnel jobs currently has the biggest leak in your business?\n\nFollow @abhijeetkumar.founder for more.\n\n#salesfunnel #funneloptimization #b2bmarketing #growthmarketing #digitalmarketing #leadgeneration #conversionrate #marketingstrategy #smallbusinessgrowth #foundertips",
+      "media_id": "18081148358461762",
+      "status": "published",
+      "created_at": 1796775581.5849583
     }
   ],
   "counters": {
-    "post_style": 7,
+    "post_style": 8,
     "palette_editorial": 4,
-    "palette_infographic": 3
+    "palette_infographic": 4
   }
 }
