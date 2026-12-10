@@ -951,11 +951,19 @@
       "media_id": "18112987934254455",
       "status": "published",
       "created_at": 1796877149.5672536
+    },
+    {
+      "source_url": "https://github.com/facebookresearch/universal-brain",
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "caption": "Meta just dropped details on a universal brain model that uses a single encoder for five different devices, trained on 113,000 hours of data. \n\nFor builders, the lesson is clear. Stop building custom silos for every new data source. Abstract your inputs and scale your training volume.\n\nHow is your team handling data ingestion complexity right now? \n\nFollow @abhijeetkumar.founder for more.\n\nSource: Hacker News\n\n#ArtificialIntelligence #MachineLearning #TechNews #DataScience #AI #Founders #Business",
+      "media_id": "17960647140278190",
+      "status": "published",
+      "created_at": 1796928671.9803293
     }
   ],
   "counters": {
-    "post_style": 10,
-    "palette_editorial": 5,
+    "post_style": 11,
+    "palette_editorial": 6,
     "palette_infographic": 5
   }
 }
