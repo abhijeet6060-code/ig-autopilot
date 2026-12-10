@@ -943,11 +943,19 @@
       "media_id": "18657636289049503",
       "status": "published",
       "created_at": 1796836672.7894914
+    },
+    {
+      "source_url": "infographic:customer-retention:20261210_043059",
+      "title": "Customer Retention",
+      "caption": "Most founders obsess over acquisition while ignoring the backdoor. Retention is not just customer service. It is a system made of onboarding, feedback loops, value delivery, re-engagement, community building, and loyalty rewards.\n\nIf you fix these six areas, your customer lifetime value increases without spending an extra dollar on ads.\n\nWhich of these six retention jobs needs the most work in your business right now?\n\nFollow @abhijeetkumar.founder for more.\n\n#customerretention #businessgrowth #startupfounder #smallbiztips #customerexperience #saasgrowth #marketingstrategy #businessoperations",
+      "media_id": "18112987934254455",
+      "status": "published",
+      "created_at": 1796877149.5672536
     }
   ],
   "counters": {
-    "post_style": 9,
+    "post_style": 10,
     "palette_editorial": 5,
-    "palette_infographic": 4
+    "palette_infographic": 5
   }
 }
