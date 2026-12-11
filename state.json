@@ -959,11 +959,19 @@
       "media_id": "17960647140278190",
       "status": "published",
       "created_at": 1796928671.9803293
+    },
+    {
+      "source_url": "infographic:social-media-growth:20261211_064714",
+      "title": "Social Media Growth",
+      "caption": "Treating social media as a single task leads to burnout.\n\nWhen you wear six distinct hats—strategist, copywriter, designer, analyst, community manager, and producer—you build a real system.\n\nWhich of these six roles do you currently spend the most time on?\n\nFollow @abhijeetkumar.founder for more.\n\n#socialmediastrategy #growthmarketing #contentcreator #businessgrowth #smallbiztips #marketingstrategy #brandbuilding #digitalmarketing #solopreneur #founders",
+      "media_id": "18422183650091868",
+      "status": "published",
+      "created_at": 1796971726.1553674
     }
   ],
   "counters": {
-    "post_style": 11,
+    "post_style": 12,
     "palette_editorial": 6,
-    "palette_infographic": 5
+    "palette_infographic": 6
   }
 }
