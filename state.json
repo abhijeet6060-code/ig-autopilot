@@ -967,11 +967,19 @@
       "media_id": "18422183650091868",
       "status": "published",
       "created_at": 1796971726.1553674
+    },
+    {
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNY1BFY1lSSlJCYWZ4MmdmaGM0OUQxYUpKUU5nSEJIWGd4RnFEZlBXVGctSjFrTERiMWpCR3pQSW12VUtoMS1fZXVsM3EwckdYLUttcXc0c1lpcGZON1piWnpfMFFRRkFnZHN6UGNJQUEzbGl4Si1URGcydngwSEpwdjRnT01XaG5yUXFTOHJRQWx5WEREVGtvZk1QRzR4dGh1c2o0SE80b3N3aVdJ?oc=5",
+      "title": "What Pilots Learned from Autopilot Could Change How Doctors Use Artificial Intelligence - Beth Israel Deaconess Medical Center",
+      "caption": "Aviation learned decades ago that autopilot can quietly erode human judgment. Medicine is now learning the same lesson with clinical AI, and business operators need to pay attention.\n\nWhen teams blindly trust AI outputs, two failure modes emerge: silent errors slip into production, and foundational skills decay across the team. The fix is not rejecting automation, but designing clear operational boundaries.\n\nTreat AI as a copilot, not the captain. Define non-negotiable review points, keep manual skills sharp, and verify telemetry before shipping.\n\nHow is your team preventing automation bias right now?\n\nFollow @abhijeetkumar.founder for more.\n\nSource: Google News: AI\n\n#artificialintelligence #operations #techleadership #automation #founders #businessstrategy #productivity",
+      "media_id": "urn:li:ugcPost:7537245078789103616",
+      "status": "published",
+      "created_at": 1797019269.1334684
     }
   ],
   "counters": {
-    "post_style": 12,
-    "palette_editorial": 6,
+    "post_style": 13,
+    "palette_editorial": 7,
     "palette_infographic": 6
   }
 }
