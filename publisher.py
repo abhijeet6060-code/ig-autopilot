@@ -4,11 +4,13 @@ Dispatches content across:
 - Facebook (Multi-photo posts & Reels)
 - LinkedIn (PDF Carousels & Video Posts)
 - YouTube (YouTube Shorts)
+- X / Twitter (image threads)
 """
 import config
 import facebook
 import instagram
 import linkedin
+import x
 
 
 def publish_carousel(image_urls, caption, local_image_paths=None):
@@ -47,6 +49,18 @@ def publish_carousel(image_urls, caption, local_image_paths=None):
             results["linkedin_error"] = str(e)
     else:
         print("[publisher] ℹ️ LinkedIn skipped (set LINKEDIN_ACCESS_TOKEN to enable).")
+
+    # 4. X / Twitter (image thread, 4 slides per post)
+    if x.is_configured() and local_image_paths:
+        try:
+            x_id = x.publish_carousel(local_image_paths, caption)
+            print(f"[publisher] ✅ X thread published! ID: {x_id}")
+            results["x"] = x_id
+        except Exception as e:
+            print(f"[publisher] ❌ X publish failed: {e}")
+            results["x_error"] = str(e)
+    else:
+        print("[publisher] ℹ️ X skipped (set X_API_KEY, X_API_SECRET, X_ACCESS_TOKEN, X_ACCESS_TOKEN_SECRET to enable).")
 
     return results
 

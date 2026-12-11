@@ -26,7 +26,7 @@ def _publish_carousel(paths, caption, url, title, out_dir, force_draft):
     try:
         urls = [uploader.upload(p) for p in paths]
         pub_res = publisher.publish_carousel(urls, caption, local_image_paths=paths)
-        media_id = pub_res.get("instagram") or pub_res.get("facebook") or pub_res.get("linkedin")
+        media_id = pub_res.get("instagram") or pub_res.get("facebook") or pub_res.get("linkedin") or pub_res.get("x")
     finally:
         uploader.cleanup()
     db.record(url, title, caption, media_id, "published")
