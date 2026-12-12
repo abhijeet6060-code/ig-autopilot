@@ -983,11 +983,19 @@
       "media_id": "urn:li:ugcPost:7537407174080344064",
       "status": "published",
       "created_at": 1797057918.0083423
+    },
+    {
+      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FeEU1TzVVU1pYZzREcTZNSXJ2d1hLYVI2RVctcHBJLWpkQjZCU0VjUEpHSzNNV00tWmw4VXhQWDZZeWdkMWtjMGlRdEZLRzNVRVpDV21BYUoxQm9rNENkZWhzQXBCemVVcHdzbGRNelA0OEN0aXJV?oc=5",
+      "title": "🔥 The bad news years of artificial intelligence - Exponential View | Azeem Azhar",
+      "caption": "Every technology cycle hits a reality phase where easy excitement meets operational friction.\n\nAs analyst Azeem Azhar points out, the AI market is entering the stage where real-world deployment challenges, cost pressures, and messy edge cases take center stage.\n\nFor operators, this is good news. When the novelty fades, companies that build defensible, boring, and tightly monitored workflows win.\n\nWhich AI tool in your current stack actually delivers positive ROI?\n\nFollow @abhijeetkumar.founder for more.\n\nSource: Google News: AI\n\n#artificialintelligence #businessstrategy #startuptips #operations #techtrends #founders #productivity",
+      "media_id": "urn:li:ugcPost:7537589783225753601",
+      "status": "published",
+      "created_at": 1797101452.6538959
     }
   ],
   "counters": {
-    "post_style": 14,
-    "palette_editorial": 7,
+    "post_style": 15,
+    "palette_editorial": 8,
     "palette_infographic": 7
   }
 }
