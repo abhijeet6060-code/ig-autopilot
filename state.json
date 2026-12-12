@@ -975,11 +975,19 @@
       "media_id": "urn:li:ugcPost:7537245078789103616",
       "status": "published",
       "created_at": 1797019269.1334684
+    },
+    {
+      "source_url": "infographic:paid-ads:20261212_064446",
+      "title": "Paid Ads",
+      "caption": "Most founders treat paid advertising like a lottery ticket: put money in, launch an image with text, and hope for revenue.\n\nWhen it fails, they blame the algorithm or assume paid ads 'just don't work for my business.'\n\nIn reality, paid acquisition is a multi-step engineering pipeline. If your offer is weak, the best ad creative can't save it. If your landing page loads in four seconds, your targeting doesn't matter. If your attribution isn't set up, you're scaling blind.\n\nTreat each of these 6 areas as an independent operational job before you touch the ad budget.\n\nWhich of these 6 areas is currently the bottleneck in your customer acquisition?\n\nFollow @abhijeetkumar.founder for more.\n\n#paidads #performancemarketing #digitaladvertising #growthmarketing #adcreative #conversionrateoptimization #marketingstrategy #bootstrapped #founders #smallbusinessgrowth",
+      "media_id": "urn:li:ugcPost:7537407174080344064",
+      "status": "published",
+      "created_at": 1797057918.0083423
     }
   ],
   "counters": {
-    "post_style": 13,
+    "post_style": 14,
     "palette_editorial": 7,
-    "palette_infographic": 6
+    "palette_infographic": 7
   }
 }
