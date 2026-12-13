@@ -991,11 +991,19 @@
       "media_id": "urn:li:ugcPost:7537589783225753601",
       "status": "published",
       "created_at": 1797101452.6538959
+    },
+    {
+      "source_url": "infographic:email-marketing:20261213_052213",
+      "title": "Email Marketing",
+      "caption": "Most founders think email marketing is just typing a newsletter and hitting send.\n\nIn reality, it is six distinct systems working in sync: list acquisition, technical deliverability, automated lifecycle flows, editorial storytelling, data segmentation, and conversion analytics.\n\nIf your deliverability is broken, your brilliant copy never gets seen. If your segmentation is missing, you blast irrelevant offers to paying customers. Fix each engine systematically to unlock predictable, owned revenue.\n\nWhich of these 6 areas needs the most work in your business right now?\n\nFollow @abhijeetkumar.founder for more.\n\n#emailmarketing #emailstrategy #businessautomation #ecommercegrowth #growthmarketing #digitalmarketingtips #smallbusinesstips #marketinganalytics #marketingoperations #founderadvice",
+      "media_id": "urn:li:ugcPost:7537748774576746497",
+      "status": "published",
+      "created_at": 1797139361.3178089
     }
   ],
   "counters": {
-    "post_style": 15,
+    "post_style": 16,
     "palette_editorial": 8,
-    "palette_infographic": 7
+    "palette_infographic": 8
   }
 }
