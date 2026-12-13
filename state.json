@@ -999,11 +999,19 @@
       "media_id": "urn:li:ugcPost:7537748774576746497",
       "status": "published",
       "created_at": 1797139361.3178089
+    },
+    {
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVEwwMUFWYjZ1eDA2SWM5UlFhMUI4TzJPX2dyOWE0ajZZRGIzX3RUT1ozLTVEQ2RKS01nTHVhRzl5Z0FpS2o1UVNucW04LTNhdTAzNlJGYjFBT3FhelR4cjJxTUtEUDhiY3VEYnRkeTg1T1ZXaDFfUFJSS0ZfY0FqUTNJbEo3SE1NM0ZxZkV0WUpnbHhLZThUREF4Ty11R1ds?oc=5",
+      "title": "Study Finds AI May Affect 1 in 4 Jobs in Washington - Washington State Standard",
+      "caption": "A recent study in Washington found that artificial intelligence could affect 1 in 4 jobs across the state.\n\nWorkplace exposure does not have to mean sudden layoffs. For operators, it signals where operational leverage will shift first. The businesses that pull ahead will not simply cut headcount. They will automate manual task chains and redirect skilled labor toward higher-leverage work.\n\nIf one-fourth of your team's workload shifts toward automation, your operating model must adapt before efficiency drops.\n\nHow is your team handling task automation this quarter?\n\nFollow @abhijeetkumar.founder for more.\n\nSource: Google News: AI\n\n#artificialintelligence #futureofwork #operations #startups #founders #leadership #productivity #management",
+      "media_id": "urn:li:ugcPost:7537944329512878081",
+      "status": "published",
+      "created_at": 1797185983.487054
     }
   ],
   "counters": {
-    "post_style": 16,
-    "palette_editorial": 8,
+    "post_style": 17,
+    "palette_editorial": 9,
     "palette_infographic": 8
   }
 }
