@@ -1015,11 +1015,19 @@
       "media_id": "urn:li:ugcPost:7538099090602139648",
       "status": "published",
       "created_at": 1797222883.8562887
+    },
+    {
+      "source_url": "https://news.ycombinator.com/item?id=50890747",
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "caption": "AI anxiety is real, especially for operators and engineers watching tech evolve daily.\n\nThe fix is not ignoring the shift, nor is it rewriting your entire roadmap every time a new benchmark drops.\n\nThe best founders treat modern AI tools like leverage, not existential threats. Keep your judgment sharp, protect your problem-solving depth, and run small experiments instead of doomscrolling.\n\nHow are you managing AI fatigue in your daily workflow?\n\nFollow @abhijeetkumar.founder for more.\n\nSource: Hacker News\n\n#artificialintelligence #founders #startups #softwareengineering #buildinpublic #techleadership #productivity",
+      "media_id": "urn:li:ugcPost:7538331387729383425",
+      "status": "published",
+      "created_at": 1797278266.6160984
     }
   ],
   "counters": {
-    "post_style": 18,
-    "palette_editorial": 9,
+    "post_style": 19,
+    "palette_editorial": 10,
     "palette_infographic": 9
   }
 }
