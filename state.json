@@ -1007,11 +1007,19 @@
       "media_id": "urn:li:ugcPost:7537944329512878081",
       "status": "published",
       "created_at": 1797185983.487054
+    },
+    {
+      "source_url": "infographic:ai-automation:20261214_043415",
+      "title": "AI Automation",
+      "caption": "Most founders treat automation like a one-time project: connect two apps with Zapier, plug in ChatGPT, and hope it never breaks.\n\nThen an API changes, an LLM hallucinates an invoice total, or an empty form field crashes the entire sequence. Real AI automation is not a single script. It is an operating system with distinct layers.\n\nYou need clear data extraction, strict prompt schemas, webhook plumbing, human-in-the-loop approvals, and active error monitoring. When all six run together, you buy back 15 to 20 hours of manual work every week without risking your client relationships.\n\nStart small: pick one bottleneck from slide 2 and automate only that step first.\n\nWhich manual task in your business eats up the most hours each week?\n\nFollow @abhijeetkumar.founder for more.\n\n#aiautomation #businessautomation #automationtools #operations #founders #smallbusinesstips #workflowautomation #systemsbuilding #productivityhacks #businesssystems",
+      "media_id": "urn:li:ugcPost:7538099090602139648",
+      "status": "published",
+      "created_at": 1797222883.8562887
     }
   ],
   "counters": {
-    "post_style": 17,
+    "post_style": 18,
     "palette_editorial": 9,
-    "palette_infographic": 8
+    "palette_infographic": 9
   }
 }
