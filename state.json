@@ -1023,11 +1023,19 @@
       "media_id": "urn:li:ugcPost:7538331387729383425",
       "status": "published",
       "created_at": 1797278266.6160984
+    },
+    {
+      "source_url": "infographic:brand-building:20261215_105911",
+      "title": "Brand Building",
+      "caption": "Most founders treat brand building like an afterthought. They post randomly, change fonts every month, and wonder why nobody remembers them.\n\nA strong brand isn't a logo. It's a system of six distinct jobs working together: design, voice, positioning, content, trust, and growth.\n\nPick one area to audit this week. Fix the gaps before you spend another dollar on marketing.\n\nWhich of these six jobs needs the most work in your business right now?\n\nFollow @abhijeetkumar.founder for more.\n\n#brandbuilding #smallbiz #businessstrategy #founder #marketingtips #entrepreneurship #brandidentity #businessgrowth #marketingsystem #startupadvice",
+      "media_id": "urn:li:ugcPost:7538558342151974912",
+      "status": "published",
+      "created_at": 1797332376.6050751
     }
   ],
   "counters": {
-    "post_style": 19,
+    "post_style": 20,
     "palette_editorial": 10,
-    "palette_infographic": 9
+    "palette_infographic": 10
   }
 }
