@@ -1031,11 +1031,19 @@
       "media_id": "urn:li:ugcPost:7538558342151974912",
       "status": "published",
       "created_at": 1797332376.6050751
+    },
+    {
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMzN0Um1jWTBZU01DMzRndFI4aEJjdUVLc1Q3X29EV1FneFp1dlNJQ1N0ZFNCNzRnREVhUFdGdlBhSlBId05lTTk5cU5BWmpzaUFOdHlWR3JjUHMwZHZjX2U3aW5oS0ZaRFVVMzVNMk5XN3hwMzJTQXlOT0k2UGgweVhBVGdNV0ZTNnlhWGJlTFRqMDZQLWlUR2ZCWlY?oc=5",
+      "title": "Artificial intelligence shifts college computer science options - VTDigger",
+      "caption": "Artificial intelligence is forcing a major shift in college computer science options. For founders and operators, this changes how new technical talent enters the market.\n\nWhen universities change their curriculum, the skills you can expect from graduates shift too. You need to adjust your hiring and internal training accordingly.\n\nHow is your team adapting to the changing talent landscape? Follow @abhijeetkumar.founder for more.\n\nSource: Google News: AI\n\n#artificialintelligence #computerscience #techhiring #futureofwork #founders #engineering #techeducation",
+      "media_id": "urn:li:ugcPost:7538750991572148224",
+      "status": "published",
+      "created_at": 1797378306.0000584
     }
   ],
   "counters": {
-    "post_style": 20,
-    "palette_editorial": 10,
+    "post_style": 21,
+    "palette_editorial": 11,
     "palette_infographic": 10
   }
 }
