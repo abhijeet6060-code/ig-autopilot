@@ -1039,11 +1039,19 @@
       "media_id": "urn:li:ugcPost:7538750991572148224",
       "status": "published",
       "created_at": 1797378306.0000584
+    },
+    {
+      "source_url": "infographic:marketing-analytics:20261216_015908",
+      "title": "Marketing Analytics",
+      "caption": "Most founders look at website traffic once a month and wonder why sales are flat. Marketing analytics is not one big task. It is six distinct operational jobs.\n\nYou need to collect clean data, analyze traffic sources, track funnel drop-offs, attribute credit correctly, build simple reports, and act on the findings.\n\nWhich of these six analytics jobs needs the most work in your business right now?\n\nFollow @theroyalsvalley for more.\n\n#marketinganalytics #dataanalytics #businessmetrics #growthmarketing #smallbiz #digitalmarketing #marketingstrategy #businessintelligence",
+      "media_id": "18224494111360614",
+      "status": "published",
+      "created_at": 1797386438.0145261
     }
   ],
   "counters": {
-    "post_style": 21,
+    "post_style": 22,
     "palette_editorial": 11,
-    "palette_infographic": 10
+    "palette_infographic": 11
   }
 }
