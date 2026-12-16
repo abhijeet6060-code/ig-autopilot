@@ -1055,11 +1055,19 @@
       "media_id": "18083206493564483",
       "status": "published",
       "created_at": 1797403709.5864487
+    },
+    {
+      "source_url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "caption": "Google's recent one billion dollar settlement over school AI deployments shows that enterprise deals come with heavy legal baggage. Founders cannot treat compliance as an afterthought when selling into regulated sectors like education.\n\nBuilding clear opt-out controls and transparent settings is no longer optional. It is the cost of doing business at scale.\n\nHow is your team handling enterprise compliance demands? Follow @theroyalsvalley for more.\n\nSource: Hacker News\n\n#artificialintelligence #businessstrategy #techlaw #compliance #enterprise #founders #regulation #theroyalsvalley",
+      "media_id": "18133311295866686",
+      "status": "published",
+      "created_at": 1797458284.5523746
     }
   ],
   "counters": {
-    "post_style": 24,
-    "palette_editorial": 12,
+    "post_style": 25,
+    "palette_editorial": 13,
     "palette_infographic": 11
   }
 }
