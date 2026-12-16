@@ -1047,11 +1047,19 @@
       "media_id": "18224494111360614",
       "status": "published",
       "created_at": 1797386438.0145261
+    },
+    {
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBFN2psY3ZvZGx2aEY5a0Z4QkJQaDcxbXAyXzNNa0poQm5YU2RINzQxOTlFVGRkcThYWGJvZl84eXc4bjJuWkgyb0hOUDFOdTR4U3J4cEtnVG54LUJ6aVB6QVlSRXhoUdIBa0FVX3lxTE1uTGtTdUlCU3ZtSkIybUNHaXc0LVEzR3RRNUw5bUdvMGg4bEJpTGctSlRiNER2bi1QcG1GMjFpMlVQd2I1MlJ1VmF0MzFDM25PTjQ1RTg2YUpTMWNXZm5lZjFiRTh4U2NZOTFJ?oc=5",
+      "title": "Artificial intelligence cyberattack warnings spark regulation push on Capitol Hill - FOX 10 Phoenix",
+      "caption": "Capitol Hill is debating new rules as AI-driven cyber threats escalate.\n\nFor operators, waiting on regulation is a mistake. Automated tools allow bad actors to probe infrastructure, generate targeted phishing emails, and spot misconfigurations in seconds.\n\nDefense comes down to reducing your attack surface and removing static credentials before an automated sweep finds them.\n\nWhat step is your team prioritizing this quarter?\n\nFollow @theroyalsvalley for more.\n\nSource: Google News: AI\n\n#cybersecurity #startups #businessstrategy #infosec #techleaders #operations #cloudsecurity #founders",
+      "media_id": "18083206493564483",
+      "status": "published",
+      "created_at": 1797403709.5864487
     }
   ],
   "counters": {
-    "post_style": 22,
-    "palette_editorial": 11,
+    "post_style": 23,
+    "palette_editorial": 12,
     "palette_infographic": 11
   }
 }
