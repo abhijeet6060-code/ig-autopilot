@@ -1071,11 +1071,19 @@
       "media_id": "18154038877677185",
       "status": "published",
       "created_at": 1797503280.7223551
+    },
+    {
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWDhraVZOcUN4VG54RjBUTEV4cXRfcUwwNEdUeERvMW0ybHJIdklsS1EyajlaNjA4cUx4VjhYX1BZa1dVZUpMRWkzVmJRM3AxQzdmdTlQbTBQMEIxMHMyWUxRLTRTSXk2NDVXYzRuY1VjTDZ0Qm81S05VVFo4bWotU2p6NTlISUdnc2Y5c1RHdUxWU21OTVRIbEhpaUxJYjJGSTJaZnNoNlVjOW9BeTVWTThkaUFsRjZta3hCd1NwaW1uZ1lldnM4N2VtMFI?oc=5",
+      "title": "Andrew Antos Of Within On How Artificial Intelligence Can Solve Business Problems - Medium",
+      "caption": "Most teams buy AI software before defining the problem.\n\nIn a recent discussion on business problem-solving, Within founder Andrew Antos emphasized grounding technology in real operational needs. The goal is not deploying models for novelty. The goal is removing business friction.\n\nStart with the tasks your team dreads doing manually. Keep the scope tight, measure the time saved, and keep humans reviewing the output.\n\nWhich workflow in your business needs automation first?\n\nFollow @theroyalsvalley for more.\n\nSource: Google News: AI\n\n#artificialintelligence #businessoperations #operations #startups #automation #techleadership #productivity",
+      "media_id": "17917478997569928",
+      "status": "published",
+      "created_at": 1797532725.2491462
     }
   ],
   "counters": {
-    "post_style": 26,
-    "palette_editorial": 13,
+    "post_style": 27,
+    "palette_editorial": 14,
     "palette_infographic": 12
   }
 }
