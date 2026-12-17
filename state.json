@@ -1063,11 +1063,19 @@
       "media_id": "18133311295866686",
       "status": "published",
       "created_at": 1797458284.5523746
+    },
+    {
+      "source_url": "infographic:linkedin-growth:20261217_102607",
+      "title": "LinkedIn Growth",
+      "caption": "Most founders treat LinkedIn like a digital resume and wonder why it doesn't bring clients. Growing on the platform actually requires managing six distinct roles.\n\nYou need to act as an architect, writer, researcher, networker, community manager, and analyst. If you skip any of these jobs, your growth stalls.\n\nPick one role you've been ignoring this week and upgrade your process.\n\nFollow @theroyalsvalley for more.\n\n#LinkedInGrowth #B2BMarketing #Founders #SmallBusiness #PersonalBranding #DigitalMarketing #ContentStrategy #BusinessGrowth #SocialMediaTips #Entrepreneurship",
+      "media_id": "18154038877677185",
+      "status": "published",
+      "created_at": 1797503280.7223551
     }
   ],
   "counters": {
-    "post_style": 25,
+    "post_style": 26,
     "palette_editorial": 13,
-    "palette_infographic": 11
+    "palette_infographic": 12
   }
 }
