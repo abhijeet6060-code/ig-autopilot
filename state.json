@@ -1087,11 +1087,19 @@
       "media_id": "18607687636070077",
       "status": "published",
       "created_at": 1797588114.912078
+    },
+    {
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVGd5NjhPRDZRdW9DdHhYanUycmNYOXczaFBKSUdhbHRwREtadVVTZTNwWG5BLUxFczA3NUVwek5YdXhDQzRaanJjZVhLWVF0eEIxNE1GMHluWmUxcm40ZU82bUxON2VJWGQ4U0xMS01xbGs5bzlNTGd2aWo1WUNvZENBY0dfVnRrZkpZTzVKMEYxS2lzRHpPd2otTmtjR3d2SXkzeQ?oc=5",
+      "title": "Artificial Intelligence Reaches 25% of Energy Work Tasks - Environment+Energy Leader",
+      "caption": "Recent industry data shows AI now touches roughly 25% of operational tasks in the energy sector. The takeaway for operators is clear: adoption does not mean replacing workers overnight.\n\nReal progress happens by identifying repetitive data gathering, pairing models with legacy software, and keeping human eyes on outliers.\n\nStart with the tasks that consume hours but require little judgment. When you protect human focus for high-stakes decisions, operational speed follows.\n\nWhat percentage of your team's weekly tasks could run on automation today?\n\nFollow @theroyalsvalley for more.\n\nSource: Google News: AI\n\n#operations #automation #businessoperations #artificialintelligence #leadership #startups #workflow",
+      "media_id": "18114777662633652",
+      "status": "published",
+      "created_at": 1797618328.5494456
     }
   ],
   "counters": {
-    "post_style": 28,
-    "palette_editorial": 14,
+    "post_style": 29,
+    "palette_editorial": 15,
     "palette_infographic": 13
   }
 }
