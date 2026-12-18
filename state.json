@@ -1079,11 +1079,19 @@
       "media_id": "17917478997569928",
       "status": "published",
       "created_at": 1797532725.2491462
+    },
+    {
+      "source_url": "infographic:ai-tools-for-founders:20261218_100021",
+      "title": "AI tools for founders",
+      "caption": "Most founders try to use AI for everything and end up using it for nothing.\n\nInstead of treating AI like a magic wand, treat it like an assembly line. Assign it specific operational jobs—from sorting customer support tickets to parsing supplier invoices—where consistency matters more than creativity.\n\nWhich of these operational areas is your business ignoring right now?\n\nFollow @theroyalsvalley for more.\n\n#AIBusiness #StartupTools #FounderLife #SmallBusinessAI #ProductivityTools #Operations #BusinessAutomation #TechStack #Entrepreneurship",
+      "media_id": "18607687636070077",
+      "status": "published",
+      "created_at": 1797588114.912078
     }
   ],
   "counters": {
-    "post_style": 27,
+    "post_style": 28,
     "palette_editorial": 14,
-    "palette_infographic": 12
+    "palette_infographic": 13
   }
 }
