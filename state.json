@@ -1095,11 +1095,19 @@
       "media_id": "18114777662633652",
       "status": "published",
       "created_at": 1797618328.5494456
+    },
+    {
+      "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTi01RFowQTNCWU1OTWxtVEtObkNESXBJRmh4Vjd6emt1Vk1rWk42WmRjNVZIalJiaXJyQjM3dXN5dXpOdkt3VnZrbzlFM0toNVBvYXdJRUlTZFJoNE5qQWpYWWhXeElTbC03ZDYwcDR4enpmeWdBUDZ0TEo5R2toVm1uS3hGSVRXQWlQeGtTb3A1MzZZZzhOYTJpNkl1SWdCSUc0UGFCcUZVN0VVYkU5ZWtsaVEwbzBDM2xDNXU0a2M3LWQycnZBR0tyNS0zU0JfUzVRLUNFSEtwN3VtV0w00gHkAUFVX3lxTFBTQ29fbHZkeHRXaWhyZ1Q5WldVMXJldVc4aDg4VzF1djZJVU51b19TekZhMEhGal8tM3ZoUzUwOUhBZXZVSkw3MUZYbUEzbWRaSkNod3IzSV9nS3JNVWcwcDl6LWVaelAxSm1BV0FOUGMtbWpGVDBGUlpJWUo1QktUZ2dNS3lHbS14ZzVWLXEtQzhmU2JHZTYzVmdEaFpnck0tOHhyYXU0UlNwTWxlZ3ZFWG9rVllmMDRZbENRSTJmSkFfanNJbEZIUG45cVlIdGd6YTZTZ3NBUTBTNmZfc1RDS3g3TQ?oc=5",
+      "title": "FAA AI news: Federal Aviation Administration officials push for artificial intelligence take over some air traffic control duties - ABC7 Los Angeles",
+      "caption": "The FAA is moving to hand certain air traffic control duties to AI. If the most cautious agency in government is automating live operations, enterprise operators should pay attention.\n\nThe lesson is not to replace staff overnight. High-stakes automation succeeds by isolating repetitive strain, giving staff assistive tooling, and setting unbreakable manual overrides.\n\nStart small. Treat intelligent systems as co-pilots with strict boundaries before granting autonomous execution.\n\nWhat critical workflow in your business is ready for automation? Follow @theroyalsvalley for more.\n\nSource: Google News: AI\n\n#artificialintelligence #operations #techbusiness #workflowautomation #founders #systemsdesign #enterprisetech",
+      "media_id": "17990682828065586",
+      "status": "published",
+      "created_at": 1797702776.3672605
     }
   ],
   "counters": {
-    "post_style": 30,
-    "palette_editorial": 15,
+    "post_style": 31,
+    "palette_editorial": 16,
     "palette_infographic": 13
   }
 }
