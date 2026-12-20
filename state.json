@@ -1103,11 +1103,19 @@
       "media_id": "17990682828065586",
       "status": "published",
       "created_at": 1797702776.3672605
+    },
+    {
+      "source_url": "infographic:content-marketing:20261220_094238",
+      "title": "Content Marketing",
+      "caption": "Content marketing fails when treated as a single daily task.\n\nWhen you sit down to \"make content,\" your brain tries to run research, strategic alignment, long-form drafting, graphic layout, distribution outreach, and data analysis all in the same hour. That friction causes burnout and inconsistent output.\n\nTreat content like a production line. Separate the research phase from the writing session. Design your templates before you draft your copy. Distribute systematically instead of hitting publish and hoping the algorithm notices.\n\nBreak the workflow down into distinct jobs and your content engine becomes predictable.\n\nWhich of these 6 roles takes up most of your time right now?\n\nFollow @theroyalsvalley for more.\n\n#contentmarketing #b2bmarketing #contentstrategy #growthstrategy #founderadvice #businessgrowth #marketingstrategy #smallbusinesstips #entrepreneurship #contentcreation",
+      "media_id": "18483331438136020",
+      "status": "published",
+      "created_at": 1797759889.7629962
     }
   ],
   "counters": {
-    "post_style": 31,
+    "post_style": 32,
     "palette_editorial": 16,
-    "palette_infographic": 13
+    "palette_infographic": 14
   }
 }
