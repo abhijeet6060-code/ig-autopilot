@@ -1111,11 +1111,19 @@
       "media_id": "18483331438136020",
       "status": "published",
       "created_at": 1797759889.7629962
+    },
+    {
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeFgtZnhoeG90MUhvSmpkSGNJTUF0VzNrakhRQVR5UkJ5aDFRR0JJMVVFZkE3djAzclJsYXBoenRpUzlCNkJPMzdpMjVWYmpTTWhZVzZXa2twdzl6ZjliZnhieG52LU9VOU84OGN5TkdNVms5aEVudE00cmVNeGJ3cXd1NGd1dXdtek1nWEdFMHhHdlJ0SXc?oc=5",
+      "title": "Opinion | How Can A.I. Be Moving So Fast and Changing So Little? - The New York Times",
+      "caption": "Models evolve every week, but operational impact remains slow across most companies.\n\nThe bottleneck is rarely the underlying model. The gap sits between generic chat windows and the actual software where your team does work. Generating text takes seconds; getting that work approved, reviewed, and shipped still takes days.\n\nTo see real gains, stop testing new tools in isolation. Anchor automation inside a single friction point with a measurable end state.\n\nWhere has automation produced genuine time savings in your business? \n\nFollow @theroyalsvalley for more.\n\nSource: Google News: AI\n\n#artificialintelligence #operations #startups #productivity #businessstrategy #founders #techleadership",
+      "media_id": "18232684033336743",
+      "status": "published",
+      "created_at": 1797789418.585961
     }
   ],
   "counters": {
-    "post_style": 32,
-    "palette_editorial": 16,
+    "post_style": 33,
+    "palette_editorial": 17,
     "palette_infographic": 14
   }
 }
