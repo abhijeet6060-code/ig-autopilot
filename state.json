@@ -1135,11 +1135,19 @@
       "media_id": "17962109736274712",
       "status": "published",
       "created_at": 1797889888.8420496
+    },
+    {
+      "source_url": "infographic:prompt-writing:20261222_104227",
+      "title": "Prompt Writing",
+      "caption": "Treating AI like a single magic wand leads to generic results. Writing good prompts actually requires shifting through six distinct professional roles.\n\nFirst, you are the researcher gathering facts. Then the strategist building frameworks, the copywriter drafting clear text, the editor removing fluff, the formatter structuring data, and the tester removing bias.\n\nStop writing vague prompts. Assign a specific job before you hit enter.\n\nWhat is your go-to prompt structure for daily work? Drop it in the comments below.\n\nFollow @theroyalsvalley for more.\n\n#ArtificialIntelligence #PromptEngineering #SmallBusiness #BusinessGrowth #Productivity #TechTools #WorkSmarter #DigitalStrategy #Founders",
+      "media_id": "18123663362050404",
+      "status": "published",
+      "created_at": 1797936247.0129468
     }
   ],
   "counters": {
-    "post_style": 35,
+    "post_style": 36,
     "palette_editorial": 18,
-    "palette_infographic": 15
+    "palette_infographic": 16
   }
 }
