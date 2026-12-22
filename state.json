@@ -1143,11 +1143,19 @@
       "media_id": "18123663362050404",
       "status": "published",
       "created_at": 1797936247.0129468
+    },
+    {
+      "source_url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "caption": "Price drops and regulatory lobbying are changing how AI business works. When competitors drive costs down, the market reacts.\n\nOperators need to watch both pricing trends and policy changes to protect their margins and infrastructure.\n\nHow is your team handling model costs right now? Follow @theroyalsvalley for more.\n\nSource: Hacker News\n\n#artificialintelligence #businessstrategy #technews #founders #startups #aiagents #innovation",
+      "media_id": "18135199285894879",
+      "status": "published",
+      "created_at": 1797969742.2732975
     }
   ],
   "counters": {
-    "post_style": 36,
-    "palette_editorial": 18,
+    "post_style": 37,
+    "palette_editorial": 19,
     "palette_infographic": 16
   }
 }
