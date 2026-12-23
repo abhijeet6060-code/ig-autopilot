@@ -1151,11 +1151,19 @@
       "media_id": "18135199285894879",
       "status": "published",
       "created_at": 1797969742.2732975
+    },
+    {
+      "source_url": "infographic:landing-pages:20261223_104541",
+      "title": "Landing Pages",
+      "caption": "Most landing pages fail not because of poor products, but because they treat web design as a single visual task.\n\nA high-converting page requires six independent disciplines running at once: positioning the offer, writing tight copy, designing clean visual hierarchy, proving trust, ensuring technical speed, and testing conversion loops.\n\nAI tools can now help you audit objections, draft tighter headline variations, and summarize user session logs in minutes. But the strategic foundation still comes from knowing how these pieces fit together.\n\nWhich of these six areas is currently the biggest bottleneck on your site?\n\nFollow @theroyalsvalley for more.\n\n#landingpage #conversionrateoptimization #cro #webdesign #growthmarketing #founders #startuptips #digitalmarketing #smallbusinessgrowth #marketingstrategy",
+      "media_id": "18130329446296292",
+      "status": "published",
+      "created_at": 1798022834.507139
     }
   ],
   "counters": {
-    "post_style": 37,
+    "post_style": 38,
     "palette_editorial": 19,
-    "palette_infographic": 16
+    "palette_infographic": 17
   }
 }
