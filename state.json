@@ -1159,11 +1159,19 @@
       "media_id": "18130329446296292",
       "status": "published",
       "created_at": 1798022834.507139
+    },
+    {
+      "source_url": "https://mistral.ai/news/mistral-discovery/",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "caption": "Mistral announced Discovery to bring frontier AI directly into the hands of scientists. For founders and operators, the signal is clear: the frontier is moving from open-ended chat to deep domain workflows.\n\nRaw foundation models are powerful, but they fail on complex technical tasks without strict operational boundaries. When applying AI to research or engineering, the value lies in scaffolding: retrieval systems, clean reference data, and deterministic evals.\n\nTreat frontier AI as a high-speed research assistant that generates candidates, not a final authority.\n\nWhere is your team applying frontier models right now?\n\nFollow @theroyalsvalley for more.\n\nSource: Hacker News\n\n#artificialintelligence #machinelearning #mistralai #techfounders #deeptech #operationalexcellence #enterprisetech",
+      "media_id": "17983189497158529",
+      "status": "published",
+      "created_at": 1798054983.769389
     }
   ],
   "counters": {
-    "post_style": 38,
-    "palette_editorial": 19,
+    "post_style": 39,
+    "palette_editorial": 20,
     "palette_infographic": 17
   }
 }
