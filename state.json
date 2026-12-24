@@ -1175,11 +1175,19 @@
       "media_id": "17918336190604333",
       "status": "published",
       "created_at": 1798109629.425278
+    },
+    {
+      "source_url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "caption": "Jensen Huang stated that Nvidia will now operate as a frontier AI model company.\n\nWhen the company supplying global compute moves up the software stack, the platform layer shifts. Thin wrappers and generic model interfaces will lose pricing power fast.\n\nFounders who win this cycle will not compete on base intelligence. They will compete on unique workflow capture, proprietary execution data, and flexible architecture.\n\nHow is your team adapting your product architecture as compute providers release frontier models?\n\nFollow @theroyalsvalley for more.\n\nSource: Hacker News\n\n#artificialintelligence #nvidia #startups #technews #softwareengineering #businessstrategy #founders",
+      "media_id": "17922557517506970",
+      "status": "published",
+      "created_at": 1798141257.674829
     }
   ],
   "counters": {
-    "post_style": 40,
-    "palette_editorial": 20,
+    "post_style": 41,
+    "palette_editorial": 21,
     "palette_infographic": 18
   }
 }
