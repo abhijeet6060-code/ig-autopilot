@@ -1167,11 +1167,19 @@
       "media_id": "17983189497158529",
       "status": "published",
       "created_at": 1798054983.769389
+    },
+    {
+      "source_url": "infographic:lead-generation:20261224_105207",
+      "title": "Lead Generation",
+      "caption": "Most founders treat lead generation like a numbers game: scrape 5,000 emails, blast a generic pitch, and pray for replies.\n\nWhen response rates stall, they assume cold outreach is dead or their market is too saturated. But lead generation is not a single task. It is a six-stage operational workflow spanning sourcing, research, outreach, capture, qualification, and follow-up.\n\nIf your pipeline is dry, inspect the individual gears. A high-intent list fails without trigger-based research. A great discovery call is wasted without structured follow-ups. Build the entire system before you attempt to scale it.\n\nWhich stage of lead generation currently slows down your pipeline?\n\nFollow @theroyalsvalley for more.\n\n#leadgeneration #b2bsales #pipelinegrowth #outboundsales #inboundmarketing #founders #b2bmarketing #salesstrategy #startuptips #demandgeneration",
+      "media_id": "17918336190604333",
+      "status": "published",
+      "created_at": 1798109629.425278
     }
   ],
   "counters": {
-    "post_style": 39,
+    "post_style": 40,
     "palette_editorial": 20,
-    "palette_infographic": 17
+    "palette_infographic": 18
   }
 }
