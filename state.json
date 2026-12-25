@@ -1183,11 +1183,19 @@
       "media_id": "17922557517506970",
       "status": "published",
       "created_at": 1798141257.674829
+    },
+    {
+      "source_url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "caption": "Open-source AI advocates are officially mobilizing in Washington as policy debates heat up.\n\nFor operators, policy risk is no longer theoretical. Licensing mandates, compute thresholds, and compliance guardrails will dictate which tools you can run and what they cost.\n\nThe founders who thrive will not be caught off guard. They will be the teams that designed portability and open fallbacks into their systems from day one.\n\nAre you building self-hosted redundancy into your AI stack yet?\n\nFollow @theroyalsvalley for more.\n\nSource: Hacker News\n\n#artificialintelligence #opensourceai #techpolicy #startups #founderlife #technews #operations",
+      "media_id": "18121913891333561",
+      "status": "published",
+      "created_at": 1798226946.9586256
     }
   ],
   "counters": {
-    "post_style": 42,
-    "palette_editorial": 21,
+    "post_style": 43,
+    "palette_editorial": 22,
     "palette_infographic": 19
   }
 }
