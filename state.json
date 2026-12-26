@@ -1191,11 +1191,19 @@
       "media_id": "18121913891333561",
       "status": "published",
       "created_at": 1798226946.9586256
+    },
+    {
+      "source_url": "infographic:product-marketing:20261226_103243",
+      "title": "Product Marketing",
+      "caption": "Most founders treat product marketing as an afterthought: build the feature, write a tweet, and hope people buy.\n\nReal product marketing is the bridge between engineering and revenue. It connects customer research, positioning, launch execution, and sales enablement into one continuous engine.\n\nWhen done right, you don't just announce features—you give your audience clear reasons to switch, upgrade, and stay.\n\nWhich of these 6 product marketing jobs is your weakest link right now?\n\nFollow @theroyalsvalley for more.\n\n#productmarketing #gotomarket #b2bmarketing #saasgrowth #startupfounder #marketingstrategy #businessgrowth #productstrategy #growthmarketing #techstartups",
+      "media_id": "18015173753779954",
+      "status": "published",
+      "created_at": 1798281270.8397238
     }
   ],
   "counters": {
-    "post_style": 43,
+    "post_style": 44,
     "palette_editorial": 22,
-    "palette_infographic": 19
+    "palette_infographic": 20
   }
 }
