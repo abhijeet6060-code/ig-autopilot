@@ -1199,11 +1199,19 @@
       "media_id": "18015173753779954",
       "status": "published",
       "created_at": 1798281270.8397238
+    },
+    {
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTTFjMzhDeDNoTnhPVmU3SlBiZWpEejc1MGFrQTI4dkszN0FoeHJHbEhLYUJBWFpaN1pmTEdreWNfVENKLWdhZE9Ta1NodkpZZlp0dnhycWRuN2dsREZlSm9ucWFNOGVuSUEzRGd3eXI4Tkp4ek15WTh0bl9SRlZ4THkwejJjX1BIRWc?oc=5",
+      "title": "If AI is so good, why is no one using it? | Eduardo Porter - The Guardian",
+      "caption": "Everyone talks about artificial intelligence, but broad workplace adoption remains remarkably slow.\n\nRecent analysis from The Guardian highlights the paradox: the technology works, yet most teams still do not use it in day-to-day operations. The issue is rarely the model capability. It is almost always workflow friction.\n\nWhen tools require separate logins, vague prompting, and extra steps, teams revert to old habits. Real integration happens when you target boring bottlenecks and place assistants where work already happens.\n\nWhere is your team seeing actual productivity gains with AI today?\n\nFollow @theroyalsvalley for more.\n\nSource: Google News: AI\n\n#artificialintelligence #businessoperations #operations #productivity #founderstrategy #automation #techleadership",
+      "media_id": "18085620341461761",
+      "status": "published",
+      "created_at": 1798309319.6022243
     }
   ],
   "counters": {
-    "post_style": 44,
-    "palette_editorial": 22,
+    "post_style": 45,
+    "palette_editorial": 23,
     "palette_infographic": 20
   }
 }
