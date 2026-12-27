@@ -1215,11 +1215,19 @@
       "media_id": "18346386007256335",
       "status": "published",
       "created_at": 1798368115.7769067
+    },
+    {
+      "source_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "caption": "Frontier AI is no longer locked behind cloud APIs. Laptop-sized open models are arriving roughly eleven months behind proprietary giants.\n\nFor operators, this changes the math on data privacy, cloud overhead, and local deployment speeds.\n\nAre you planning to test local open models this quarter?\n\nFollow @theroyalsvalley for more.\n\nSource: Hacker News\n\n#artificialintelligence #machinelearning #openaisource #techbusiness #startupstrategy #computerglobal #futureoftech #founders",
+      "media_id": "18169219087497679",
+      "status": "published",
+      "created_at": 1798396654.8330717
     }
   ],
   "counters": {
-    "post_style": 46,
-    "palette_editorial": 23,
+    "post_style": 47,
+    "palette_editorial": 24,
     "palette_infographic": 21
   }
 }
