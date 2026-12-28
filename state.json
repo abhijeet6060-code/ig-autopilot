@@ -1231,11 +1231,19 @@
       "media_id": "18096809354224626",
       "status": "published",
       "created_at": 1798460281.7223816
+    },
+    {
+      "source_url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "caption": "Recent reports surfaced of an Anthropic engineer confirming a trojan in Claude Desktop. While technical details on intent remain limited, the takeaway for operators is immediate.\n\nMost teams treat desktop AI clients like standard web apps. In reality, local assistants have direct access to internal folders, background scripts, and system processes.\n\nProtecting company data requires basic isolation. Restrict drive access, run desktop tools in sandboxes, and audit outbound network traffic.\n\nHow is your team managing local permissions for desktop AI agents?\n\nFollow @theroyalsvalley for more.\n\nSource: Hacker News\n\n#ai #cybersecurity #infosec #startups #techfounders #anthropic #devtools #operations",
+      "media_id": "18137838007685457",
+      "status": "published",
+      "created_at": 1798500740.9489346
     }
   ],
   "counters": {
-    "post_style": 48,
-    "palette_editorial": 24,
+    "post_style": 49,
+    "palette_editorial": 25,
     "palette_infographic": 22
   }
 }
