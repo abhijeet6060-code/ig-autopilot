@@ -1223,11 +1223,19 @@
       "media_id": "18169219087497679",
       "status": "published",
       "created_at": 1798396654.8330717
+    },
+    {
+      "source_url": "infographic:competitive-intelligence:20261228_121608",
+      "title": "Competitive Intelligence",
+      "caption": "Most founders guess what their competitors are doing. That wastes time and misses market shifts.\n\nCompetitive intelligence is not about copying rivals. It is about using AI to systematically track pricing changes, content gaps, customer complaints, and new product updates without manual effort.\n\nWhen you automate research, you spot opportunities faster and build a smarter product strategy.\n\nWhich area of competitor research do you currently ignore?\n\nFollow @theroyalsvalley for more.\n\n#CompetitiveIntelligence #BusinessStrategy #SmallBusiness #MarketResearch #AIForBusiness #StartupTips #FounderLife #BusinessGrowth",
+      "media_id": "18096809354224626",
+      "status": "published",
+      "created_at": 1798460281.7223816
     }
   ],
   "counters": {
-    "post_style": 47,
+    "post_style": 48,
     "palette_editorial": 24,
-    "palette_infographic": 21
+    "palette_infographic": 22
   }
 }
