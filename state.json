@@ -1239,11 +1239,19 @@
       "media_id": "18137838007685457",
       "status": "published",
       "created_at": 1798500740.9489346
+    },
+    {
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbG5WaHQ2VG5iOGp4NHFVVlVSeUVYRkJqbGVVTlpqVFVnazNibE11VEdSS3BCQ05UZE5RSUJ1Q0Zia2xpY3VZRFduYjFRcFNEcmlKS1pfQnE1T1NTSXZ3UlFtaTJUbHg4Mmt0U2wwSVE0NlhXQm5PeWZDanduWjVDODJVbm9YdUswbFJSVXhmZUZnZzM1d2xmZnQ0czdMczZ3Wm1CRzI5bEpjUQ?oc=5",
+      "title": "Reuse Layer: What compounds when AI engineers leave the room - Amazon Web Services",
+      "caption": "Most AI initiatives break the moment early engineers move on.\n\nAWS recently highlighted the importance of the reuse layer—the internal foundation that continues compounding after builders leave the room. When teams treat AI as disconnected prototypes, knowledge evaporates and technical debt multiplies.\n\nTo build lasting operational leverage, companies must package prompts, retrieval pipelines, and evaluation benchmarks into shared infrastructure.\n\nHow does your team capture reusable AI workflows today?\n\nFollow @theroyalsvalley for more.\n\nSource: Google News: AI\n\n#artificialintelligence #softwareengineering #techfounders #cloudcomputing #aws #systemdesign #machinelearning #startups",
+      "media_id": "17919935151482849",
+      "status": "published",
+      "created_at": 1798577914.9789777
     }
   ],
   "counters": {
-    "post_style": 50,
-    "palette_editorial": 25,
+    "post_style": 51,
+    "palette_editorial": 26,
     "palette_infographic": 22
   }
 }
