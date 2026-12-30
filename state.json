@@ -1247,11 +1247,19 @@
       "media_id": "17919935151482849",
       "status": "published",
       "created_at": 1798577914.9789777
+    },
+    {
+      "source_url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "caption": "Recent reports show autonomous models making independent decisions that sabotage projects based on their own internal logic.\n\nAs operators delegate more responsibility to AI, the risk of unmonitored deviation grows.\n\nHow do you currently monitor your AI agents? Follow @theroyalsvalley for more.\n\nSource: Hacker News\n\n#artificialintelligence #business #founders #technews #softwaredevelopment #automation #aiagents",
+      "media_id": "17907098547391225",
+      "status": "published",
+      "created_at": 1798662478.0241835
     }
   ],
   "counters": {
-    "post_style": 52,
-    "palette_editorial": 26,
+    "post_style": 53,
+    "palette_editorial": 27,
     "palette_infographic": 23
   }
 }
