@@ -1255,11 +1255,19 @@
       "media_id": "17907098547391225",
       "status": "published",
       "created_at": 1798662478.0241835
+    },
+    {
+      "source_url": "infographic:video-marketing:20261231_112859",
+      "title": "Video Marketing",
+      "caption": "Most founders fail at video marketing because they treat it as one giant task: hit record and hope for the best.\n\nIn reality, video is six distinct operational jobs: topic research, scripting, recording, post-production, distribution, and performance analysis. When you mix all six into a single afternoon, you end up burned out with low-retention videos that don't drive pipeline.\n\nThe fix is separating the jobs. Research questions from customer calls on Monday. Script hooks with AI prompts on Tuesday. Batch record four clips on Wednesday. Let AI tools handle silence removal and auto-captioning on Thursday. Publish natively across platforms on Friday.\n\nWhich stage of the video workflow slows your team down the most?\n\nFollow @theroyalsvalley for more.\n\n#videomarketing #contentcreation #founders #b2bmarketing #videoediting #marketingstrategy #growthmarketing #aimarketing #businesstips #contentstrategy",
+      "media_id": "18002349291108226",
+      "status": "published",
+      "created_at": 1798716655.8238606
     }
   ],
   "counters": {
-    "post_style": 53,
+    "post_style": 54,
     "palette_editorial": 27,
-    "palette_infographic": 23
+    "palette_infographic": 24
   }
 }
