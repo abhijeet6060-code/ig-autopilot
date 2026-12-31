@@ -1263,11 +1263,19 @@
       "media_id": "18002349291108226",
       "status": "published",
       "created_at": 1798716655.8238606
+    },
+    {
+      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZFpSV3FoYkJXbE5wVktEMUVvN3RrZncwSnItOTVrS3JBc0p5WGE3VXlZVE5vdVFjSndzYm5LRzUtcnd0OGlFZDFXWXVXdUdPcjVOOTh3MnBFem1LSVV5RmxWZ0dKN3NRVkVlcm5XNUp2eVVZVWg3QnNKekJXQ2xtb28wUXVrSlRyZW5zR1ZvbXowelRhZVU4QnRCYWlqa2RaNWhnWlNIV05YeXpvWDNnYjFKQlZUcXRxWkNGX2RLTXRDamJTSGo3N3NZVUM3LVk3bFJjVg?oc=5",
+      "title": "FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports - Reuters",
+      "caption": "The FAA just finalized a deal for a potential 10% equity stake in AI startup Air Space Intelligence, according to the Wall Street Journal.\n\nThis marks a shift in tech procurement. Instead of acting strictly as a customer paying annual license fees, regulators are securing equity upside in the critical systems running their daily operations.\n\nFor enterprise founders, the signal is clear: standard vendor contracts are vulnerable to budget cycles, but equity stakes create long-term structural alignment. When you solve national choke points, you are no longer just a vendor.\n\nWould you grant an agency equity in exchange for guaranteed market distribution?\n\nFollow @theroyalsvalley for more.\n\nSource: Google News: AI\n\n#artificialintelligence #govtech #startups #venturecapital #b2btech #founders #aviationtech #enterprisesoftware",
+      "media_id": "18082303838772593",
+      "status": "published",
+      "created_at": 1798749735.6977863
     }
   ],
   "counters": {
-    "post_style": 54,
-    "palette_editorial": 27,
+    "post_style": 55,
+    "palette_editorial": 28,
     "palette_infographic": 24
   }
 }
