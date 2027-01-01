@@ -1279,11 +1279,19 @@
       "media_id": "17997447705109165",
       "status": "published",
       "created_at": 1798803909.4503431
+    },
+    {
+      "source_url": "https://river.ai/river-1-base",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "caption": "River-1-Base just arrived with a 2.66T-parameter open-weight model. Frontier scale is no longer restricted to proprietary cloud APIs.\n\nWhen open models reach multi-trillion parameters, the build versus buy equation shifts for operators. Closed APIs offer zero-maintenance setup. Open weights offer total data sovereignty, custom fine-tuning, and margin control at enterprise volume.\n\nRunning models of this size requires careful planning. Evaluate inference costs, test internal tasks directly, and ensure your deployment cluster remains secure.\n\nAre you running open weights in production yet?\n\nFollow @theroyalsvalley for more.\n\nSource: Hacker News\n\n#artificialintelligence #machinelearning #opensourceai #techfounders #startups #softwareengineering #deeplearning #aicompute",
+      "media_id": "18670617760057632",
+      "status": "published",
+      "created_at": 1798837321.6211658
     }
   ],
   "counters": {
-    "post_style": 56,
-    "palette_editorial": 28,
+    "post_style": 57,
+    "palette_editorial": 29,
     "palette_infographic": 25
   }
 }
