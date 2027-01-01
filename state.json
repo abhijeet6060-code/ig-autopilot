@@ -1271,11 +1271,19 @@
       "media_id": "18082303838772593",
       "status": "published",
       "created_at": 1798749735.6977863
+    },
+    {
+      "source_url": "infographic:ai-copywriting:20270101_114336",
+      "title": "AI Copywriting",
+      "caption": "Most founders treat AI copywriting as a single task: type a prompt, get a blog post, publish it raw. The result? Generic content that sounds like everyone else.\n\nCopywriting is actually six distinct jobs. When you break the process down and use AI for specific steps—like research, outlining, and variation testing—while keeping human editing at the center, your writing gets sharper and more practical.\n\nHow do you currently use AI in your writing workflow? \n\nFollow @theroyalsvalley for more.\n\n#aicopywriting #contentstrategy #smallbizmarketing #founderlife #marketingtips #aitools #businessgrowth #copywritingtips",
+      "media_id": "17997447705109165",
+      "status": "published",
+      "created_at": 1798803909.4503431
     }
   ],
   "counters": {
-    "post_style": 55,
+    "post_style": 56,
     "palette_editorial": 28,
-    "palette_infographic": 24
+    "palette_infographic": 25
   }
 }
