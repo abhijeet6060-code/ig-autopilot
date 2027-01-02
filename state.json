@@ -1287,11 +1287,19 @@
       "media_id": "18670617760057632",
       "status": "published",
       "created_at": 1798837321.6211658
+    },
+    {
+      "source_url": "infographic:ai-marketing:20270102_104724",
+      "title": "AI Marketing",
+      "caption": "Most founders treat AI marketing as a single task: write a prompt, get a post, hit publish.\n\nThat approach usually results in generic content that fails to convert. In reality, marketing with AI requires wearing six distinct operational hats.\n\nFrom deep customer research to automated workflows, treating AI as a suite of specific functional tools changes everything about how small businesses scale their reach.\n\nWhich of these six jobs are you currently using AI for the most?\n\nFollow @theroyalsvalley for more.\n\n#aimarketing #smallbiz #marketingstrategy #businessgrowth #aitools #digitalmarketing #founders #marketingautomation #contentstrategy",
+      "media_id": "18125445356605911",
+      "status": "published",
+      "created_at": 1798886937.4991186
     }
   ],
   "counters": {
-    "post_style": 57,
+    "post_style": 58,
     "palette_editorial": 29,
-    "palette_infographic": 25
+    "palette_infographic": 26
   }
 }
